@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inkwell is a thoughtful place for ideas worth sharing.">
+  <title>Inkwell | Ideas worth sharing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#home"><span class="brand-mark">i</span><span>inkwell</span></a><nav><a href="#home" class="nav-link active">Explore</a><button class="button button-dark write-button">Write a story <span>+</span></button><button class="avatar" id="accountButton" aria-label="Account">?</button></nav></header>
+  <main id="app"></main>
+  <div id="toast" role="status"></div>
+  <div class="modal-wrap" id="modalWrap" hidden><div class="modal-backdrop" data-close></div><section class="modal" role="dialog" aria-modal="true"><button class="modal-close" data-close aria-label="Close">x</button><div id="modalContent"></div></section></div>
+  <script src="/app.js"></script>
+</body>
+</html>
